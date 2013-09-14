@@ -1,0 +1,13 @@
+## Organization of main tasks, F2013
+
+
+### Bifolio images
+
+We should complete creating bifolio images for all bifolio spreads.  The project issue tracker lists all missing bifolios.  Files should be created with GIMP (or a GIMP clone like Seashore on the Mac), saved as `.xcf` files, and a second copy exported to `.png` format.
+
+sam16 can upload images to `shot.holycross.edu`;  neelsmith can then convert them to pyramidal files that can be added to our image service.
+
+
+### Expanding our codex model
+
+We should work out how we want to organize this task.  We should add information about the quire organization of the codex.
