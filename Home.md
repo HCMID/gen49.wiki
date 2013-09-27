@@ -5,7 +5,7 @@ We can use this wiki to keep notes, tips, etc.
 Here are some notes on [organization of our initial work](https://github.com/neelsmith/gen49/wiki/Organization).
 
 
-## Software for editing images
+## Free software for editing images
 
 - [GIMP][gimp] (cross-platform)
 - [Seashore][seashore] (GIMP clone, OS X only)
