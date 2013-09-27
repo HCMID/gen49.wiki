@@ -1,6 +1,5 @@
-Welcome to the gen49 wiki!  We are editing Geneva Latin MS 49, a text of Jerome's *Chronicles*.
-
-We can use this wiki to keep notes, tips, etc.
+Welcome to the gen49 wiki!  We are editing Geneva Library, Ms. lat. 49, 
+and St. Gallen Kantonsbibliothek, Vadianische Sammlung 298, both texts of Jerome's *Chronicles*.
 
 Here are some notes on [organization of our initial work](https://github.com/neelsmith/gen49/wiki/Organization).
 
