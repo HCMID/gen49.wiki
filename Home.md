@@ -18,7 +18,7 @@ Here are some notes on [organization of our initial work](https://github.com/nee
 - [Citable resources][1] (currently served from Houston)
 - Guide to [creating images of bifolio spreads with GIMP][2] (also useful for Mac users
 working Seashore)
-
+- Downloadable [images of CodVadSgl 298](http://shot.holycross.edu/codvad298/)
 
 
 
