@@ -20,3 +20,9 @@ that can be added to our image service.
 ### Expanding our codex model
 
 We should work out how we want to organize this task.  We should add information about the quire organization of the codex.
+
+### XML Editing
+
+When we begin working on our edition of the text, we should start with the first Olympic games.
+This starts on folio 68 verso.
+
