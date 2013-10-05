@@ -1,5 +1,8 @@
-Welcome to the gen49 wiki!  We are editing Geneva Library, Ms. lat. 49, 
-and St. Gallen Kantonsbibliothek, Vadianische Sammlung 298, both texts of Jerome's *Chronicles*.
+Welcome to the gen49 wiki!  We are editing Geneva Library, Ms. lat. 49,  Jerome's *Chronicles*.
+We are coordinating this work with parallel work on a second MS of the *Chronicles*,  St. Gallen Kantonsbibliothek, Vadianische Sammlung 298.  See the [separate github repository for that work][vs298].
+
+
+[vs298]: https://github.com/neelsmith/vadslg298
 
 Here are some notes on [organization of our initial work](https://github.com/neelsmith/gen49/wiki/Organization).
 
