@@ -16,7 +16,7 @@ Within each era, the first table should be identified with an `@n` attribute `t1
 
 Tables generally begin with a special row giving header labels for the table.  This row should have an `@n` value of `header`. 
 
-Every cell in the header role should a `role` attribute.  Values should be one of `olympiad`, `abraham`, `filum` or `spatium`.  Cells that have role `filum` should also have an `@n` attribute identifying which filum appears in 
+Every cell in the header role should a `role` attribute.  Values should be one of `olympiad`, `abraham`, `filum` or `spatium`.  Cells that have role `filum` should also have an `@n` attribute identifying which filum appears in that column.  Use only values from [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
 
 
 
