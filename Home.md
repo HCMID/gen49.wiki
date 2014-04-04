@@ -1,8 +1,11 @@
-Welcome to the gen49 wiki!  We are editing Geneva Library, Ms. lat. 49,  Jerome's *Chronicles*.
+This wiki is for contributors to the HC MID edition of Geneva Library, Ms. lat. 49,  Jerome's *Chronicles*.
 We are coordinating this work with parallel work on a second MS of the *Chronicles*,  St. Gallen Kantonsbibliothek, Vadianische Sammlung 298.  
 
 
-Here are some notes on [organization of our initial work](https://github.com/neelsmith/gen49/wiki/Organization).
+## Important information
+
+- guide to [TEI markup](https://github.com/HCMID/gen49/wiki/Guide-to-TEI-usage)
+- notes on [organization of our initial work](https://github.com/neelsmith/gen49/wiki/Organization).
 
 
 ## Free software for editing images
