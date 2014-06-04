@@ -4,7 +4,7 @@
 
 -Edited folios: 71v-72r, 72v-73r, 73v-74r, 74v-75r
 
--Created Image to Text Citations for "71v-72r", 72v-73r, 73v-74r
+-Created Image to Text Citations for all above folios
 
 -Re-edited folios from June 2 & 3, beginning to tag placeName and persName  
 
