@@ -1,5 +1,11 @@
 ## Daily log, most recent entry on top ##
 
+#June 4, 2014#
+
+-Edited folios: 71v-72r, 72v-73r, 73v-74r, 74v-75r
+-Created Image to Text Citations for 71v-72r, 72v-73r, 73v-74r
+-Re-edited folios from June 2 & 3, beginning to tag placeName and persName  
+
 #June 3, 2014#
 
 - Completed editing folio 70v-71r of gen49 manuscript, and three-quarters of folio 71v-72r of gen49.
