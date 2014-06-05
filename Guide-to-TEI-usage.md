@@ -27,6 +27,15 @@ Data rows fall in three categories:
 2. Events such as change of rule without any numeric data:  use `@role` = `regnal`.
 3. Normal data rows:  no `@role` attribute needed;  for `@n` attribute, use the format OLYMPIAD_YEAR, e.g., year 1 of the second Olympiad would have `@n` attribute `2_1`.
 
+###Templates
+
+Though not strictly necessary, the creation of templates for each header make editing easier. The template should have as many rows as there are under a given header. The designation of all cells without numerical content as 'spatium' in a template prevents the editor from having to add in 'spatium' designations later.
+1.For Olympiad rows, designate all cells with '@role' = 'spatium' and remove the spatia wherever necessary later.
+2. Regnal rows, like Olympiad rows, should consist exclusively of spatia for the template. 
+3. For normal data rows, note a pattern of where cells have numbers. Mark any cells without numbers or with text content with '@role' = 'spatium'. These spatia should be removed where there is text content in the manuscript.
+
+
+
 ### Identifying cells
 1. If there is no text or number in a cell: `@role`=`spatium`
 2. If an Olympiad and a regnal row occur in the same row: `@role` = `Olympiad` `@n` = # for the row, and individual regnal cell: `@role` = `regnal`
