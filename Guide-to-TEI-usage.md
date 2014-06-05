@@ -29,10 +29,11 @@ Data rows fall in three categories:
 
 ###Templates
 
-Though not strictly necessary, the creation of templates for each header make editing easier. The template should have as many rows as there are under a given header. The designation of all cells without numerical content as 'spatium' in a template prevents the editor from having to add in 'spatium' designations later.
-*1.For Olympiad rows: designate all cells with '@role' = 'spatium' and remove the spatia wherever necessary later.
-*2. Regnal rows: like Olympiad rows, should consist exclusively of spatia for the template. 
-*3. For normal data rows: note a pattern of where cells have numbers. Mark any cells without numbers or with text content with '@role' = 'spatium'. These spatia should be removed where there is text content in the manuscript.
+Though not strictly necessary, the creation of templates for each header make editing easier. The template should have as many rows as there are under a given header. The designation of all cells without numerical content as `spatium` in a template prevents the editor from having to add in `spatium` designations later.
+
+1.For Olympiad rows: designate all cells with `@role` = `spatium` and remove the `spatia` wherever necessary later.
+2. Regnal rows: like Olympiad rows, should consist exclusively of `spatia` for the template. 
+3. For normal data rows: note a pattern of where cells have numbers. Mark any cells without numbers or with text content with `@role` = `spatium`. These `spatia` should be removed where there is text content in the manuscript.
 
 
 
