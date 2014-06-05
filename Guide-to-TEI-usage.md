@@ -29,7 +29,7 @@ Data rows fall in three categories:
 
 ### Identifying cells
 1. If there is no text or number in a cell: `@role`=`spatium`
-2. If an Olympiad and a regnal row occur in the same row: `@role` = `Olympiad` `n` = # for the row, and individual regnal cell: `@role` = `regnal`
+2. If an Olympiad and a regnal row occur in the same row: `@role` = `Olympiad` `@n` = # for the row, and individual regnal cell: `@role` = `regnal`
 3. If there is a change in name of the group in the header in the middle of the page, individual cell is labeled as `@role` = `filium` and text is then typed in the same cell 
 4. If there is only a number in the cell, it needs no additional identification
 
