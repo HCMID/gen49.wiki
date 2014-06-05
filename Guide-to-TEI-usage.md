@@ -24,7 +24,9 @@ Every cell in the header role should a `role` attribute.  Values should be one o
 Data rows fall in three categories:
 
 1. Change of Olympiad:  use `@role` = `olympiad` and `@n` = the Olympiad number in normal Arabic numerals (e.g., the row for Olympiad 1 should have `@n` attribute = `1`).
+
 2. Events such as change of rule without any numeric data:  use `@role` = `regnal`.
+
 3. Normal data rows:  no `@role` attribute needed;  for `@n` attribute, use the format OLYMPIAD_YEAR, e.g., year 1 of the second Olympiad would have `@n` attribute `2_1`.
 
 ###Templates
