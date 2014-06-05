@@ -6,7 +6,7 @@
 
 -Created Image to Text Citations for all above folios
 
--Re-edited all previously edited folios, tagging <placeName>, <persName>, <rs type="ethnic">, and <num>  
+-Re-edited all previously edited folios, tagging placeName, persName, rs type="ethnic", and num  
 
 #June 3, 2014#
 
