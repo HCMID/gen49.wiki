@@ -16,6 +16,8 @@ Within each era, the first table should be identified with an `@n` attribute `t1
 
 Tables generally begin with a special row giving header labels for the table.  This row should have an `@n` value of `header`. 
 
+When labeling multiple header rows within the same division and table, label each as `header_1`, `header_2`, etc.
+
 Every cell in the header role should a `role` attribute.  Values should be one of `olympiad`, `abraham`, `filum`, `annimundi`,  or `spatium`.  Cells that have role `filum` should also have an `@n` attribute identifying which filum appears in that column.  Use only values from [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
 
 
@@ -37,7 +39,7 @@ Though not strictly necessary, the creation of templates for each header make ed
 
 2. Regnal rows: like Olympiad rows, should consist exclusively of `spatia` for the template. 
 
-3. For regnal rows: label row with `@n` = 2_1_r1 if the row should occur directly below the first line of the second Olympiad. 
+3. For regnal rows: label row with `@n` = `2_1_r1` if the row should occur directly below the first line of the second Olympiad. 
 
 3. For normal data rows: note a pattern of where cells have numbers. Mark any cells without numbers or with text content with `@role` = `spatium`. These `spatia` should be removed where there is text content in the manuscript.
 
