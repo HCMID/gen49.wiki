@@ -1,5 +1,11 @@
 ## Daily log, most recent entry on top ##
 
+##June 6, 2014##
+
+- Edited folios: 79v-80r and half of 80v-81r
+- Created Image to Text Citation for everything listed above
+- Met to discuss future plans in XML editing
+
 #June 5, 2014#
 
 - Edited folios: 75v-76r, 76v-77r, 77v-78r, 78v-79r
