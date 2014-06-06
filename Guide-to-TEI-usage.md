@@ -37,14 +37,35 @@ Though not strictly necessary, the creation of templates for each header make ed
 
 2. Regnal rows: like Olympiad rows, should consist exclusively of `spatia` for the template. 
 
+3. For regnal rows: label row with `@n` = 2_1_r1 if the row should occur directly below the first line of the second Olympiad. 
+
 3. For normal data rows: note a pattern of where cells have numbers. Mark any cells without numbers or with text content with `@role` = `spatium`. These `spatia` should be removed where there is text content in the manuscript.
 
 
 
 ### Identifying cells
-1. If there is no text or number in a cell: `@role`=`spatium`
-2. If an Olympiad and a regnal row occur in the same row: `@role` = `Olympiad` `@n` = # for the row, and individual regnal cell: `@role` = `regnal`
-3. If there is a change in name of the group in the header in the middle of the page, individual cell is labeled as `@role` = `filium` and text is then typed in the same cell 
-4. If there is only a number in the cell, it needs no additional identification
+1. If there is no text or number in a cell: `@role`=`spatium`.
+
+2. If an Olympiad and a regnal row occur in the same row: `@role` = `Olympiad` `@n` = # for the row, and individual regnal cell: `@role` = `regnal`.
+
+3. If there is a change in name of the group in the header in the middle of the page, individual cell is labeled as `@role` = `filium` and text is then typed in the same cell. 
+
+4. If there is only a number in the cell, it needs no additional identification.
+
+### Identifying Text
+
+1. If the author of the manuscript uses an abbreviation, use the <choice<abbr<expan options and include both the abbreviated text, and, if possible, the text that he intended to refer to through that abbrevation.  ex. ann. would expand to annos
+
+2. If there is a name of a person, use <persName to tag the text.
+
+3. If there is the name of a place, use <placeName
+
+4. If an ethnic group is referred to, such as medorum, use <rs type="ethnic"
+
+5. If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. <placeName<choice<abbr<expan
+
+6. Whenever there is a number, use <num around the Roman numerals.
+
+
 
 
