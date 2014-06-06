@@ -60,7 +60,7 @@ Though not strictly necessary, the creation of templates for each header make ed
 
 3. If there is the name of a place, use `<placeName`
 
-4. If an ethnic group is referred to, such as medorum, use `<rs` `type`=`"ethnic"`
+4. If an ethnic group is referred to, such as Medorum, use `<rs` `type`=`"ethnic"`
 
 5. If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. `<placeName``<choice``<abbr``<expan`
 
