@@ -6,6 +6,8 @@
 
 -Created Image to Text Citations for all above folios
 
+-Began to further edit the project Wiki
+
 #June 4, 2014#
 
 -Edited folios: 71v-72r, 72v-73r, 73v-74r, 74v-75r
