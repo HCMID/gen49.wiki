@@ -24,5 +24,7 @@ We should work out how we want to organize this task.  We should add information
 ### XML Editing
 
 When we begin working on our edition of the text, we should start with the first Olympic games.
-This starts on folio 68 verso. <p>Find a guide to XML editing on this manuscript (here)[https://github.com/HCMID/gen49/wiki/Guide-to-TEI-usage]</p>
+This starts on folio 68 verso. 
+
+Find a guide to XML editing on this manuscript (here)[https://github.com/HCMID/gen49/wiki/Guide-to-TEI-usage]
 
