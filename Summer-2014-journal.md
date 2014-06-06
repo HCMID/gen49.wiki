@@ -2,19 +2,19 @@
 
 #June 5, 2014#
 
--Edited folios: 75v-76r, 76v-77r, 77v-78r, 78v-79r
+- Edited folios: 75v-76r, 76v-77r, 77v-78r, 78v-79r
 
--Created Image to Text Citations for all above folios
+- Created Image to Text Citations for all above folios
 
--Began to further edit the project Wiki
+- Began to further edit the project Wiki
 
 #June 4, 2014#
 
--Edited folios: 71v-72r, 72v-73r, 73v-74r, 74v-75r
+- Edited folios: 71v-72r, 72v-73r, 73v-74r, 74v-75r
 
--Created Image to Text Citations for all above folios
+- Created Image to Text Citations for all above folios
 
--Re-edited all previously edited folios, tagging placeName, persName, rs type="ethnic", and num  
+- Re-edited all previously edited folios, tagging placeName, persName, rs type="ethnic", and num  
 
 #June 3, 2014#
 
