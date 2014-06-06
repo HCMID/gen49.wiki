@@ -54,17 +54,17 @@ Though not strictly necessary, the creation of templates for each header make ed
 
 ### Identifying Text
 
-1. If the author of the manuscript uses an abbreviation, use the <choice<abbr<expan options and include both the abbreviated text, and, if possible, the text that he intended to refer to through that abbrevation.  ex. ann. would expand to annos
+1. If the author of the manuscript uses an abbreviation, use the `<choice``<abbr``<expan` options and include both the abbreviated text, and, if possible, the text that he intended to refer to through that abbrevation.  ex. ann. would expand to annos
 
-2. If there is a name of a person, use <persName to tag the text.
+2. If there is a name of a person, use `<persName` to tag the text.
 
-3. If there is the name of a place, use <placeName
+3. If there is the name of a place, use `<placeName`
 
-4. If an ethnic group is referred to, such as medorum, use <rs type="ethnic"
+4. If an ethnic group is referred to, such as medorum, use `<rs` `type`=`"ethnic"`
 
-5. If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. <placeName<choice<abbr<expan
+5. If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. `<placeName``<choice``<abbr``<expan`
 
-6. Whenever there is a number, use <num around the Roman numerals.
+6. Whenever there is a number, use `<num` around the Roman numerals.
 
 
 
