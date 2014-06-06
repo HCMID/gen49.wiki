@@ -33,7 +33,16 @@ Data rows fall in three categories:
 
 ###Templates
 
-Though not strictly necessary, the creation of templates for each header make editing easier. The template should have as many rows as there are under a given header. The designation of all cells without numerical content as `spatium` in a template prevents the editor from having to add in `spatium` designations later.
+Though not strictly necessary, the creation of templates after creating the header makes editing a folio much easier. Essentially one is creating the skeleton of the folio, without adding the specific text on the page:
+
+- Create a new row following the header. Count the number of columns on the folio, and create a blank cell in the row for every corresponding column. For the columns that will contain strictly numbers, leave those cells blank. For the cells that will contain text, add the `@role` = `spatium`. One now has the basic skeleton of a normal data row on the folio.
+
+- Now count the number of normal data rows on the folio, and having copied the skeleton created in the previous step, copy and paste the skeleton that number of times. 
+
+- Now note within the new skeleton where the first Olympiad or regnal row would begin, and create a new row.
+
+
+- The designation of all cells without numerical content as `spatium` in a template prevents the editor from having to add in `spatium` designations later.
 
 1.For Olympiad rows: designate all cells with `@role` = `spatium` and remove the `spatia` wherever necessary later.
 
