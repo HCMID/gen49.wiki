@@ -31,29 +31,6 @@ Data rows fall in three categories:
 
 3. Normal data rows:  no `@role` attribute needed;  for `@n` attribute, use the format OLYMPIAD_YEAR, e.g., year 1 of the second Olympiad would have `@n` attribute `2_1`.
 
-###Templates
-
-Though not strictly necessary, the creation of templates after creating the header makes editing a folio much easier. Essentially one is creating the skeleton of the folio, without adding the specific text on the page:
-
-- Create a new row following the header. Count the number of columns on the folio, and create a blank cell in the row for every corresponding column. For the columns that will contain strictly numbers, leave those cells blank. For the cells that will contain text, add the `@role` = `spatium`. One now has the basic skeleton of a normal data row on the folio.
-
-- Now count the number of normal data rows on the folio, and having copied the skeleton created in the previous step, copy and paste the skeleton that number of times. 
-
-- Now note within the new skeleton where the first Olympiad or regnal row would begin, and create a new row.
-
-
-- The designation of all cells without numerical content as `spatium` in a template prevents the editor from having to add in `spatium` designations later.
-
-1.For Olympiad rows: designate all cells with `@role` = `spatium` and remove the `spatia` wherever necessary later.
-
-2. Regnal rows: like Olympiad rows, should consist exclusively of `spatia` for the template. 
-
-3. For regnal rows: label row with `@n` = `2_1_r1` if the row should occur directly below the first line of the second Olympiad. 
-
-3. For normal data rows: note a pattern of where cells have numbers. Mark any cells without numbers or with text content with `@role` = `spatium`. These `spatia` should be removed where there is text content in the manuscript.
-
-
-
 ### Identifying cells
 1. If there is no text or number in a cell: `@role`=`spatium`.
 
