@@ -2,7 +2,7 @@
 
 #June 5, 2014#
 
--Edited folios: 75v-76r, 76v-77r, 77v-78r
+-Edited folios: 75v-76r, 76v-77r, 77v-78r, 78v-79r
 
 -Created Image to Text Citations for all above folios
 
