@@ -54,6 +54,8 @@ Data rows fall in three categories:
 
 6. Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
 
+7. If a certain word is unambiguously clear text, yet does not make syntactical sense, use the `<sic>` tag denote that the error is inherent to the text, and not an error in the XML editing. 
+
 
 
 
