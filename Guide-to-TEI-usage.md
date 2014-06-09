@@ -52,7 +52,7 @@ Data rows fall in three categories:
 
 5. If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. `<placeName``<choice``<abbr``<expan`
 
-6. Whenever there is a number, use `<num` around the Roman numerals.
+6. Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
 
 
 
