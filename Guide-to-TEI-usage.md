@@ -32,11 +32,11 @@ Data rows fall in three categories:
 3. Normal data rows:  no `@role` attribute needed;  for `@n` attribute, use the format OLYMPIAD_YEAR, e.g., year 1 of the second Olympiad would have `@n` attribute `2_1`.
 
 ### Identifying cells
-1. If there is no text or number in a cell: `@role`=`spatium`.
+1. If there is no text or number in a cell, identify each individual cell with the tag `@role`=`spatium`.
 
-2. If an Olympiad and a regnal row occur in the same row: `@role` = `Olympiad` `@n` = # for the row, and individual regnal cell: `@role` = `regnal`.
+2. If a change in rule occurs in the same row as a change in Olympiad, identify the row using the procedure outlined for any normal Olympiad row. However, in the individual cell where the change in rule occurs, identify that cell with the tag `@role` = `regnal`.
 
-3. If there is a change in name of the group in the header in the middle of the page, individual cell is labeled as `@role` = `filium` and text is then typed in the same cell. 
+3. If there is a change in name of the group in the header in the middle of the page, denoted most often by a circular data entry identical to those in the header row, the individual cell is labeled as `@role` = `filium` with an appropriate `@n` tag consistent with [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
 
 4. If there is only a number in the cell, it needs no additional identification.
 
