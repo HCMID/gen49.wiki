@@ -1,5 +1,11 @@
 ## Daily log, most recent entry on top ##
 
+##June 9, 2014##
+
+-Edited folios: 81v-82r, 82v-83r, and the first half of 83v-84r
+
+-Created Image to Text Citations for everything listed above
+
 ##June 6, 2014##
 
 - Edited folios: 79v-80r and half of 80v-81r
