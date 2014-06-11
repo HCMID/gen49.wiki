@@ -42,23 +42,25 @@ Data rows fall in three categories:
 
 ### Identifying Text
 
-- When the author of the manuscript uses an abbreviation, use, first of all, the element `choice`. Within the `choice` brackets, add the elements `abbr` and `expan`. Within the `abbr` element, type the observed abbreviated form. Within the `expan` element type the inferred unabbreviated form. e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
+- When the author of the manuscript uses an abbreviation, use, first of all, the element `choice`. Within the `choice` brackets, add the elements `abbr` and `expan`. Within the `abbr` element, type the observed abbreviated form. Within the `expan` element type the inferred unabbreviated form. 
+e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
 
 - If there is a name of a person, use the element `persName` to edit the text. E.g. `<persName>`Alexander`</persName>
 
-- If there is the name of a place, use the element `placeName` to edit the text. E.g. `<placeName>`athenis`</placeName>`
+- If there is the name of a geographic location - cities, countries, rivers, mountains, hills, etc. - use the element `placeName` to edit the text. E.g. `<placeName>`athenis`</placeName>`
 
-- If an ethnic group is referred to, such as the Medes, use the element `<rs>` with the added attribute `type`=`"ethnic"` to edit the text.
+- If an ethnic group is referred to, such as the Medes, use the element `<rs>` with the added attribute `type`=`"ethnic"` to edit the text. e.g. `<rs type="ethinc">` Medorum `</rs>`
 
 - If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
 E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>`
 
-- Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
+- Whenever there is a Roman numeral, either in the table proper or within the text, use `num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional element is required.
 
 - If a certain word is unambiguously clear in its appearance, yet does not make syntactical sense, approach the word in one of two ways:
-  - If the intended correct form can be easily inferred, i.e. a simple typographical error, place the observed, incorrect form within the tag `sic`, and the corrected form within the tag `corr`. Put the two words next to one another without a space, with the `sic` tag preceding the `corr` tag. Place both elements within the element `choice` . E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>`
+  - If the intended correct form can be easily inferred, i.e. a simple typographical error, use the element `choice`. Within the brackets of the `choice`, add the element `sic` first, followed by the element `corr`. Within the `sic` element, type the observed, incorrect form. Within the `corr` element, type the corrected form. E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>`
+  - If the intended correct form cannot be easily inferred, simply edit the text using the `sic` element. 
 
-7. If a certain word is unambiguously clear text, yet does not make syntactical sense, use the element `<sic>` to denote that the error is inherent to the text, and not an error in the XML editing. 
+- Sometimes, the scribe himself will correct the morphology of a word right on the page. Often this means writing the corrected form above the incorrect form. In this case, edit the text in the same way as the method for a typographical error noted above, using the syntax: `<choice>``<sic>``</sic>``<corr>``</corr>``</choice>`
 
 
 
