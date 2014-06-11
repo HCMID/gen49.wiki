@@ -50,7 +50,8 @@ Data rows fall in three categories:
 
 - If an ethnic group is referred to, such as Medorum, use `<rs` `type`=`"ethnic"`
 
-- If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. `<placeName``<choice``<abbr``<expan`
+- If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
+E.g. `<placeName>``<choice>``<abbr>`Iudea``</abbr>``<expan>`Iudeam`</expan>``</choice>`
 
 - Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
 
