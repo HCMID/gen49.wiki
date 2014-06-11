@@ -57,7 +57,9 @@ E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</
 - Whenever there is a Roman numeral, either in the table proper or within the text, use `num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional element is required.
 
 - If a certain word is unambiguously clear in its appearance, yet does not make syntactical sense, approach the word in one of two ways:
-  - If the intended correct form can be easily inferred, i.e. a simple typographical error, use the element `choice`. Within the brackets of the `choice`, add the element `sic` first, followed by the element `corr`. Within the `sic` element, type the observed, incorrect form. Within the `corr` element, type the corrected form. E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>`
+  - If the intended correct form can be easily inferred, i.e. a simple typographical error, use the element `choice`. Within the brackets of the `choice`, add the element `sic` first, followed by the element `corr`. Within the `sic` element, type the observed, incorrect form. Within the `corr` element, type the corrected form. 
+E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>`
+  
   - If the intended correct form cannot be easily inferred, simply edit the text using the `sic` element. 
 
 - Sometimes, the scribe himself will correct the morphology of a word right on the page. Often this means writing the corrected form above the incorrect form. In this case, edit the text in the same way as the method for a typographical error noted above, using the syntax: `<choice>``<sic>``</sic>``<corr>``</corr>``</choice>`
