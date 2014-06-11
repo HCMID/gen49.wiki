@@ -1,5 +1,13 @@
 ## Daily log, most recent entry on top ##
 
+##June 10, 2014##
+
+- Edited folios second half of 84v-85r, 85v-86r, and 86v.
+
+- Created Image to Text Citations for 84v-85r and 85v-86r
+
+- Created a new Collection of Citations linking Image, Text, and Artifact in one table, and added the artifact citation to the existing Image-to-Text citation for every folio thus far edited
+
 ##June 9, 2014##
 
 -Edited folios: 81v-82r, 82v-83r, and the first half of 83v-84r
