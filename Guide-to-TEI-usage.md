@@ -32,23 +32,23 @@ Data rows fall in three categories:
 3. Normal data rows:  no `@role` attribute needed;  for `@n` attribute, use the format OLYMPIAD_YEAR, e.g., year 1 of the second Olympiad would have `@n` attribute `2_1`.
 
 ### Identifying cells
-1. If there is no text or number in a cell, identify each individual cell with the tag `@role`=`spatium`.
+1. If there is no text or number in a cell, identify each individual cell with the attribute `@role`=`spatium`.
 
-2. If a change in rule occurs in the same row as a change in Olympiad, identify the row using the procedure outlined for any normal Olympiad row. However, in the individual cell where the change in rule occurs, identify that cell with the tag `@role` = `regnal`.
+2. If a change in rule occurs in the same row as a change in Olympiad, identify the row using the procedure outlined for any normal Olympiad row. However, in the individual cell where the change in rule occurs, identify that cell individually with the attribute `@role` = `regnal`.
 
-3. If there is a change in name of the group in the header in the middle of the page, denoted most often by a circular data entry identical to those in the header row, the individual cell is labeled as `@role` = `filium` with an appropriate `@n` tag consistent with [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
+3. If there is a change in name of the group in the header in the middle of the page, denoted most often by a circular data entry identical to those in the header row, the individual cell is labeled as `@role` = `filium` with an appropriate `@n` attribute consistent with [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
 
 4. If there is only a number in the cell, it needs no additional identification.
 
 ### Identifying Text
 
-- If the author of the manuscript uses an abbreviation, use the `<choice>``<abbr>``<expan>` options and include both the abbreviated text, and, if possible, the text that he intended to refer to through that abbreviation.  ex. ann. would expand to annos
+- When the author of the manuscript uses an abbreviation, use, first of the element `choice`. Within the `choice` brackets, add the elements `abbr` and `expan`. Within the `abbr` element, type the observed abbreviated form. Within the `expan` element type the inferred unabbreviated form. e.g. `<choice>``<abbr>hr`</abbr>``<expan>`habetur`</expan>``</choice>`
 
-- If there is a name of a person, use `<persName` to tag the text.
+- If there is a name of a person, use the element `persName` to edit the text. E.g. `<persName>`Alexander`</persName>
 
-- If there is the name of a place, use `<placeName`
+- If there is the name of a place, use the element `placeName` to edit the text. E.g. `<placeName>`athenis`</placeName>`
 
-- If an ethnic group is referred to, such as Medorum, use `<rs` `type`=`"ethnic"`
+- If an ethnic group is referred to, such as the Medes, use the element `<rs>` with the added attribute `type`=`"ethnic"` to edit the text.
 
 - If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
 E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>`
@@ -56,9 +56,9 @@ E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</
 - Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
 
 - If a certain word is unambiguously clear in its appearance, yet does not make syntactical sense, approach the word in one of two ways:
-  - If the intended correct form can be easily inferred, i.e. a simple typographical error, place the observed, incorrect form within the tag `sic`, and the corrected form within the tag `corr`. Put the two words next to one another without a space, with the `sic` tag preceding the `corr` tag. Place both tags within a `choice` tag. E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>`
+  - If the intended correct form can be easily inferred, i.e. a simple typographical error, place the observed, incorrect form within the tag `sic`, and the corrected form within the tag `corr`. Put the two words next to one another without a space, with the `sic` tag preceding the `corr` tag. Place both elements within the element `choice` . E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>`
 
-7. If a certain word is unambiguously clear text, yet does not make syntactical sense, use the `<sic>` tag denote that the error is inherent to the text, and not an error in the XML editing. 
+7. If a certain word is unambiguously clear text, yet does not make syntactical sense, use the element `<sic>` to denote that the error is inherent to the text, and not an error in the XML editing. 
 
 
 
