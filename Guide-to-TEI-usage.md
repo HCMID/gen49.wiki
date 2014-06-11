@@ -55,7 +55,7 @@ Data rows fall in three categories:
 - Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
 
 - If a certain word is unambiguously clear in its appearance, yet does not make syntactical sense, approach the word in one of two ways:
-  - If the intended correct form can be easily inferred, i.e. a simple typographical error, place the observed, incorrect form within the tag `sic`, and the corrected form within the tag `corr`. Put the two words next to one another without a space, with the `sic` tag preceding the `corr` tag. Place both tags within a `choice` tag. E.g. "<choice><sic>Ateniensium</sic><corr>Atheniensium</corr></choice>"
+  - If the intended correct form can be easily inferred, i.e. a simple typographical error, place the observed, incorrect form within the tag `sic`, and the corrected form within the tag `corr`. Put the two words next to one another without a space, with the `sic` tag preceding the `corr` tag. Place both tags within a `choice` tag. E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>`
 
 7. If a certain word is unambiguously clear text, yet does not make syntactical sense, use the `<sic>` tag denote that the error is inherent to the text, and not an error in the XML editing. 
 
