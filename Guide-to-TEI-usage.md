@@ -42,7 +42,7 @@ Data rows fall in three categories:
 
 ### Identifying Text
 
-- When the author of the manuscript uses an abbreviation, use, first of the element `choice`. Within the `choice` brackets, add the elements `abbr` and `expan`. Within the `abbr` element, type the observed abbreviated form. Within the `expan` element type the inferred unabbreviated form. e.g. `<choice>``<abbr>hr`</abbr>``<expan>`habetur`</expan>``</choice>`
+- When the author of the manuscript uses an abbreviation, use, first of all, the element `choice`. Within the `choice` brackets, add the elements `abbr` and `expan`. Within the `abbr` element, type the observed abbreviated form. Within the `expan` element type the inferred unabbreviated form. e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
 
 - If there is a name of a person, use the element `persName` to edit the text. E.g. `<persName>`Alexander`</persName>
 
