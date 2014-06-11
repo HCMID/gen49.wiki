@@ -2,7 +2,7 @@
 
 ##June 11, 2014##
 
-- Edited folios 87r, 88v, 88r, and 89v
+- Edited folios 87r, 88r, 88v, and 89r
 
 - Created Image to Text to Artifact Citations for all above folios
 
