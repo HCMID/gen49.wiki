@@ -42,17 +42,20 @@ Data rows fall in three categories:
 
 ### Identifying Text
 
-1. If the author of the manuscript uses an abbreviation, use the `<choice``<abbr``<expan` options and include both the abbreviated text, and, if possible, the text that he intended to refer to through that abbrevation.  ex. ann. would expand to annos
+- If the author of the manuscript uses an abbreviation, use the `<choice>``<abbr>``<expan>` options and include both the abbreviated text, and, if possible, the text that he intended to refer to through that abbreviation.  ex. ann. would expand to annos
 
-2. If there is a name of a person, use `<persName` to tag the text.
+- If there is a name of a person, use `<persName` to tag the text.
 
-3. If there is the name of a place, use `<placeName`
+- If there is the name of a place, use `<placeName`
 
-4. If an ethnic group is referred to, such as Medorum, use `<rs` `type`=`"ethnic"`
+- If an ethnic group is referred to, such as Medorum, use `<rs` `type`=`"ethnic"`
 
-5. If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. `<placeName``<choice``<abbr``<expan`
+- If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. ex. `<placeName``<choice``<abbr``<expan`
 
-6. Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
+- Whenever there is a Roman numeral, in both the table proper and within the text, use `<num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional tag is required.
+
+- If a certain word is unambiguously clear in its appearance, yet does not make syntactical sense, approach the word in one of two ways:
+  - If the intended correct form can be easily inferred, i.e. a simple typographical error such as writing Ateniensium rather than Atheniensium, 
 
 7. If a certain word is unambiguously clear text, yet does not make syntactical sense, use the `<sic>` tag denote that the error is inherent to the text, and not an error in the XML editing. 
 
