@@ -1,5 +1,13 @@
 ## Daily log, most recent entry on top ##
 
+##June 11, 2014##
+
+- Edited folios 87r, 88v, 88r, and 89v
+
+- Created Image to Text to Artifact Citations for all above folios
+
+- Updated the Wiki
+
 ##June 10, 2014##
 
 - Edited folios second half of 84v-85r, 85v-86r, and 86v.
@@ -21,6 +29,8 @@
 - Created Image to Text Citation for everything listed above
 
 - Met to discuss future plans in XML editing
+
+-Updated the Wiki
 
 #June 5, 2014#
 
