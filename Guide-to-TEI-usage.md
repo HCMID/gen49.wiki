@@ -53,7 +53,7 @@ e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
 
 - If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
 E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>` 
-  - Often, personal name will have adjectival descriptors, e.g. Nabuchdonosor *secundus*, Arctinus *milesius*, etc. 
+  - Often, personal name will have adjectival descriptors, e.g. Nabuchdonosor *secundus*, Arctinus *milesius*, etc. In this case, the adjectival descriptor is included within the `persName` element. If the adjectival descriptor is also a ethnic group, continue to use the element `rs` within the `persName` element.
 
 
 - Whenever there is a Roman numeral, either in the table proper or within the text, use `num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional element is required.
