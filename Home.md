@@ -23,7 +23,7 @@ We are coordinating this work with parallel work on a second MS of the *Chronicl
 - Guide to [creating images of bifolio spreads with GIMP][2] (also useful for Mac users
 working Seashore)
 - Separate [github repository for work on VadSlg 298][vs298].
-
+- List of [Major Events in the Chronicles][3]
 
 
 
@@ -32,3 +32,5 @@ working Seashore)
 [1]: http://beta.hpcc.uh.edu/tomcat/jerome/
 
 [vs298]: https://github.com/neelsmith/vadslg298
+
+[3]: https://github.com/HCMID/gen49/wiki/References-to-Big-Moments-in-the-Chronicles-in-gen49
