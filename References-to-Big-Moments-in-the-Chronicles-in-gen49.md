@@ -1,0 +1,19 @@
+- Establishment of 1st Olympiad 68v-69r
+- Romulus becomes 1st king of Rome 71r
+- First Exile of the Jews 71v-72r
+- End of the Athenian King 75v
+- Babylonian Exile in 80v
+- Ascension of the Persians 82v
+- Fall of the Lydians 83v
+- Fall of the Egyptians 85r
+- The Ptolemies begin to rule in Egypt 92v
+- Syria and Asia unite 94r
+- Return of Judaean Kingdom 98v
+- End of Egypt under Cleopatra 104v
+- Jesus is born! 105v
+- A summation of years as well as the earthquake at Bithynia 107r
+- Destruction of the Temple under Vespasian 109v
+- End of Eusebius's histories 119r
+- Summation of Year 122r-122v
+- End of Jerome's Histories 122v
+- End of the Manuscript 126r
