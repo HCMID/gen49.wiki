@@ -52,7 +52,9 @@ e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
 - If an ethnic group is referred to, such as the Medes, use the element `<rs>` with the added attribute `type`=`"ethnic"` to edit the text. e.g. `<rs type="ethinc">` Medorum `</rs>`
 
 - If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
-E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>`
+E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>` 
+  - Often, personal name will have adjectival descriptors, e.g. Nabuchdonosor *secundus*, Arctinus *milesius*, etc. 
+
 
 - Whenever there is a Roman numeral, either in the table proper or within the text, use `num` around the Roman numerals. If the number is written out as word, e.g. unus, duos, tres, etc., no additional element is required.
 
