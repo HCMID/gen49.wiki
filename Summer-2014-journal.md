@@ -1,5 +1,11 @@
 ## Daily log, most recent entry on top ##
 
+##June 12, 2014##
+
+- Edited 91v, 92r and much of 92v, excluding a large, troublesome passage involving the rise of the Alexandrain Egyptions
+
+- Created Image to Text to Artifact Citations for 91v and 92r
+
 ##June 11, 2014##
 
 - Edited folios 87r, 88r, 88v, and 89r
