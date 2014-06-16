@@ -66,6 +66,8 @@ E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>
 
 - Sometimes, the scribe himself will correct the morphology of a word right on the page. Often this means writing the corrected form above the incorrect form. In this case, edit the text in the same way as the method for a typographical error noted above, using the syntax: `<choice>``<sic>``</sic>``<corr>``</corr>``</choice>`
 
+- For numbers in the thousands, the scribe will often put a bar over the digits intended to be in the thousands. For example, if the number presented is IIIICCCC for 4,400, the following syntax must be used to represent this construction: `<choice>``<abbr>``IIIICCCC``</abbr>``<expan>``<num>``IIII``</num>``milia``<num>``CCCC``</num>``</expan>``</choice>`
+
 
 
 
