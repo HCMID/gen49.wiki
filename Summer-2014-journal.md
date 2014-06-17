@@ -1,6 +1,18 @@
 ## Daily log, most recent entry on top ##
 
-##June 14, 2014##
+##June 17, 2014
+
+- Edited 97r, 97v, 89v, 90r
+
+- Created bifolio image spreads for 89v-90r, 103v-104r
+
+- Create Image to Text to Artifact Citations for 97r, 97v
+
+- Added element <title to all names of books from first olympiad to the current point we are editing
+
+- Created a drop box for our future bifolios of the St. Gallen 298
+
+##June 16, 2014##
 
 - Edited 94v, 95r, 95v, 96r, and 96v
 
