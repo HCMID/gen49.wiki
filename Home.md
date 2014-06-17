@@ -22,7 +22,8 @@ We are coordinating this work with parallel work on a second MS of the *Chronicl
 - [Citable resources][1] (currently served from Houston)
 - Guide to [creating images of bifolio spreads with GIMP][2] (also useful for Mac users
 working Seashore)
-- Separate [github repository for work on VadSlg 298][vs298].
+- Page-by-page [images of St. Gallen 298](http://beta.hpcc.uh.edu/hmt/e-codices-mirror/latin/CodSang298/)
+- Separate [github repository for work on St. Gallen 298][vs298].
 - List of [Major Events in the Chronicles][3]
 
 
