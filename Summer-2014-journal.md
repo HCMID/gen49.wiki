@@ -1,8 +1,16 @@
 ## Daily log, most recent entry on top ##
 
+##June 14, 2014##
+
+- Edited 94v, 95r, 95v, 96r, and 96v
+
+- Created Image to Text to Artifact Citations for 94v, 95r, 95v, 96r, 96v
+
+- Created new protocol for editing numbers that represent thousands of numbers
+
 ##June 13, 2014##
 
-- Edited 92v (still excluding the large troublesome passage), 93r, 93v, and 94v
+- Edited 92v (still excluding the large troublesome passage), 93r, 93v, and 94r
 
 - Created Image to Text to Artifact Citations for 93r
 
