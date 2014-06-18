@@ -1,5 +1,13 @@
 ## Daily log, most recent entry on top ##
 
+##June 18, 2014
+
+- Edited 98r, 98v, 99r, 99v
+
+- Created Image to Text to Artifact Citations for 98r, 98v, 99r, 99v
+
+- Updated the Wiki
+
 ##June 17, 2014
 
 - Edited 97r, 97v, 89v, 90r
@@ -28,7 +36,7 @@
 
 ##June 12, 2014##
 
-- Edited 91v, 92r and much of 92v, excluding a large, troublesome passage involving the rise of the Alexandrain Egyptions
+- Edited 91v, 92r and much of 92v, excluding a large, troublesome passage involving the rise of the Alexandrian Egyptians
 
 - Created Image to Text to Artifact Citations for 91v and 92r
 
