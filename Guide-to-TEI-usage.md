@@ -68,7 +68,8 @@ E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>
 
 - For numbers in the thousands, the scribe will often put a bar over the digits intended to be in the thousands. For example, if the number presented is IIIICCCC for 4,400, the following syntax must be used to represent this construction: `<choice>``<abbr>``IIIICCCC``</abbr>``<expan>``<num>``IIII``</num>``milia``<num>``CCCC``</num>``</expan>``</choice>`
 
-- When the scribe refers to a written work, use the element `title` to edit the entire title of the work.
+- When the scribe refers to a written work, use the element `title` to edit the entire title of the work. E.g.
+`<title>`librum machabeorum`<title>`
 
 
 
