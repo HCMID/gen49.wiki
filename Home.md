@@ -5,7 +5,7 @@ We are coordinating this work with parallel work on a second MS of the *Chronicl
 ## Important information
 
 - guide to [TEI markup](https://github.com/HCMID/gen49/wiki/Guide-to-TEI-usage)
-- guide to [Citing Images](https://github.com/HCMID/gen49/wiki/Guide-to-Creating-Imae-Citiations)
+- guide to [Citing Images](https://github.com/HCMID/gen49/wiki/Guide-to-Creating-Image-Citiations)
 - notes on [organization of our initial work](https://github.com/neelsmith/gen49/wiki/Organization).
 
 
