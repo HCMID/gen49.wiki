@@ -1,5 +1,17 @@
 ## Daily log, most recent entry on top ##
 
+##June 19, 2014
+
+- Edited 100r, 100v, 101r, 101v
+
+- Created Image to Text Artifact Citations for 100r, 100v, 101r, 101v
+
+- Updated the Wiki
+
+- Added the urn for an illustration to the graphics compilation
+
+- Created bifolios for Codvad298: 44v-45r, 45v-46r
+
 ##June 18, 2014
 
 - Edited 98r, 98v, 99r, 99v
