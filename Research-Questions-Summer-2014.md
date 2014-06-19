@@ -6,5 +6,5 @@
 
 - What is the scribe referring to when he comments about his own copy of text?
 
-- How often/in what instances does the scribe speak in first person (90r)?
+- How often/in what instances does the scribe speak in first person (90r, 101v)?
 
