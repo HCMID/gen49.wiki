@@ -1,5 +1,13 @@
 ## Daily log, most recent entry on top ##
 
+##June 20, 2014
+
+- Edited 102r, 102v, 103r
+
+- Created Image to Text Artifact Citations for 102r, 102v
+
+- Added the urn for an illustration to the graphics compilation
+
 ##June 19, 2014
 
 - Edited 100r, 100v, 101r, 101v
