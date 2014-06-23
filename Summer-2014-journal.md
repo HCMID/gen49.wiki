@@ -4,7 +4,7 @@
 
 - Edited 102r, 102v, 103r, 103v
 
-- Created Image to Text Artifact Citations for 102r, 102v
+- Created Image to Text Artifact Citations for 102r, 102v, 103r
 
 - Added the urn for an illustration to the graphics compilation
 
