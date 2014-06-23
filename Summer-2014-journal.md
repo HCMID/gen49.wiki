@@ -2,7 +2,7 @@
 
 ##June 20, 2014
 
-- Edited 102r, 102v, 103r
+- Edited 102r, 102v, 103r, 103v
 
 - Created Image to Text Artifact Citations for 102r, 102v
 
