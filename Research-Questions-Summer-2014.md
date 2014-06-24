@@ -10,3 +10,6 @@
 
 - Why does Christ appear frequently in the Roman column for performing miracles and such, but his genealogy appears in Judean column?  Which column did Jerome intend for his birth to be under? (105v-107r)
 
+- What instances does the scribe refer to other writers/scholars of history? (106v)
+ex. Virgil mentions C. Assinius Gallus = he is important
+
