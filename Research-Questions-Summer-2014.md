@@ -8,7 +8,7 @@
 
 - How often/in what instances does the scribe speak in first person (90r, 101v)?
 
-- Why does Christ appear frequently in the Roman column for performing miracles and such, but his genealogy appears in Judean column?  Which column did Jerome intend for his birth to be under? (105v-107r)
+- Why does Christ appear frequently in the Roman column for performing miracles and such, but he and John the Baptist appear in  the Judean column?  Which column did Jerome intend for his birth to be under? (105v-107r)
 
 - What instances does the scribe refer to other writers/scholars of history? (106v)
 ex. Virgil mentions C. Assinius Gallus = he is important
