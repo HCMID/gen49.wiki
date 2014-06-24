@@ -8,3 +8,5 @@
 
 - How often/in what instances does the scribe speak in first person (90r, 101v)?
 
+- Why does Christ appear frequently in the Roman column for performing miracles and such, but his genealogy appears in Judean column?  Which column did Jerome intend for his birth to be under? (105v-107r)
+
