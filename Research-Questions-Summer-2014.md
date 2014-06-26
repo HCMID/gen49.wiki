@@ -11,5 +11,6 @@
 - Why does Christ appear frequently in the Roman column for performing miracles and such, but he and John the Baptist appear in  the Judean column?  Which column did Jerome intend for his birth to be under? (105v-107r)
 
 - What instances does the scribe refer to other writers/scholars of history?
-ex. Virgil mentions C. Assinius Gallus (106v), Josephus and Phlegon discuss events of death of Christ (107r)
+ex. Virgil mentions C. Assinius Gallus (106v), Josephus and Phlegon discuss events of death of Christ (107r),
+Josephus writes of killing in Judea (109v)
 
