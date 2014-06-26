@@ -6,6 +6,8 @@
 
 - Created Image to Text Artifact Citations for 107v, 108r, 108v
 
+- Created image bifolios for codvad298-46v-47r thru codvad298-52v-53r
+
 ##June 24, 2014
 
 - Edited 106r, 106v, 107r, half of 107v
