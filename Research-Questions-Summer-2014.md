@@ -14,3 +14,5 @@
 ex. Virgil mentions C. Assinius Gallus (106v), Josephus and Phlegon discuss events of death of Christ (107r),
 Josephus writes of killing in Judea (109v), Irenaeus discusses persecution of Christians (110v), death of Traianus written of somewhere else (111v)
 
+- What is the significance behind two nearly identical lines of text in two different cells? (112v)
+
