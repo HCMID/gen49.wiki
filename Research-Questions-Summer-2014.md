@@ -2,7 +2,7 @@
 
 - What is the significance of illustrations next to certain passages (100v)(103r)?
 
-- What is the significance when text is written in different colors (primarily red) as compared to the rest of the column (111r,107v, 80v)?
+- What is the significance when text is written in different colors (primarily red) as compared to the rest of the column (113r, 111r, 107v, 80v)?
 
 - What is the scribe referring to when he comments about his own copy of text?
 
