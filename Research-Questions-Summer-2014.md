@@ -16,3 +16,5 @@ Josephus writes of killing in Judea (109v), Irenaeus discusses persecution of Ch
 
 - What is the significance behind two identical lines of text in two different cells? (Justinus in 112v) (Aeschylus in 87r, 87v)
 
+- Why does the scribe stop marking the succession of bishops with a regnal symbol? (114v)
+
