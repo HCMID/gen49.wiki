@@ -1,5 +1,15 @@
 ## Daily log, most recent entry on top ##
 
+##June 30, 2014
+
+- Edited 113v, 114r
+
+- Created Image to Text Artifact Citations for 113v, 114r
+
+- Edited the Wiki
+
+- Created image bifolios for St. Gallen: 59v-60r thru 73v-74r
+
 ##June 27, 2014
 
 - Edited 111v, 112r, 112v, 113r
