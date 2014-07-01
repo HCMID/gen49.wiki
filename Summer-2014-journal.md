@@ -1,5 +1,11 @@
 ## Daily log, most recent entry on top ##
 
+##July 1, 2014
+
+- Edited 114v, 115r, 115v, 116r
+
+- Created Image to Text Artifact Citations for 114v, 115r, 115v
+
 ##June 30, 2014
 
 - Edited 113v, 114r
