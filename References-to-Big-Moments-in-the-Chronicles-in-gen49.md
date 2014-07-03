@@ -11,7 +11,7 @@
 - Return of Judaean Kingdom 98v
 - End of Egypt under Cleopatra 104v
 - Jesus is born! 105v
-- A summation of years as well as the earthquake at Bithynia 107r
+- A summation of years as well as the death of Christ 107r
 - Destruction of the Temple under Vespasian 109v
 - End of Eusebius's histories 119r
 - Summation of Year 122r-122v
