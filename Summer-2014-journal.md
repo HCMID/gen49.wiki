@@ -4,7 +4,7 @@
 
 - Edited 116v, 117r, 117v, 118r, 118v
 
-- Created Image to Text Artifact Citations for 116v, 117r, 117v, 118r
+- Created Image to Text Artifact Citations for 116v, 117r, 117v, 118r, 118v
 
 ##July 1, 2014
 
