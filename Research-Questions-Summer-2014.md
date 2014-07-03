@@ -6,7 +6,7 @@
 
 - What is the scribe referring to when he comments about his own copy of text?
 
-- How often/in what instances does the scribe speak in first person (90r, 101v, 114r)?
+- How often/in what instances does the scribe speak in first person (90r, 101v, 114r, 119r)?
 
 - Why does Christ appear frequently in the Roman column for performing miracles and such, but he and John the Baptist appear in  the Judean column?  Which column did Jerome intend for his birth to be under? (105v-107r)
 
