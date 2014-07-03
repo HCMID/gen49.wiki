@@ -1,5 +1,13 @@
 ## Daily log, most recent entry on top ##
 
+##July 3, 2014
+
+- Edited 119r
+
+- Created Image to Text Artifact Citations for 119r
+
+- Correct mistakes/ misspellings in XML document
+
 ##July 2, 2014
 
 - Edited 116v, 117r, 117v, 118r, 118v
