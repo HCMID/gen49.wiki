@@ -18,5 +18,5 @@ Josephus writes of killing in Judea (109v), Irenaeus discusses persecution of Ch
 
 - Why does the scribe stop marking the succession of bishops with a regnal symbol? (114v)
 
--Does Jerome's material concerning Homeric subject matter reference any scholars also discussed in the Homer Multitext groups' work?
+- Does Jerome's material concerning Homeric subject matter reference any scholars also discussed in the Homer Multitext groups' work?
 
