@@ -1,5 +1,19 @@
 ## Daily log, most recent entry on top ##
 
+##July 8, 2014
+
+- Edited 121v, 122r, 122v
+
+- Created Image to Text Artifact Citations for 121v, 122r, 122v
+
+- Finished Gen 49 through all of the Olympiads
+
+##July 7, 2014
+
+- Edited 119v, 120r, 120v, 121r
+
+- Created Image to Text Artifact Citations for 119v, 120r, 120v, 121r
+
 ##July 3, 2014
 
 - Edited 119r
