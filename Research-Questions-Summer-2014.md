@@ -20,3 +20,6 @@ Josephus writes of killing in Judea (109v), Irenaeus discusses persecution of Ch
 
 - Does Jerome's material concerning Homeric subject matter reference any scholars also discussed in the Homer Multitext groups' work?
 
+- How was this manuscript composed? The existence of faint marks seems to suggest a second scribe or at the very least a second pass.
+
+- What do the alternate readings (introduced by al') tells us about the source material for the composition of the manuscript?
