@@ -1,5 +1,13 @@
 ## Daily log, most recent entry on top ##
 
+##July 9, 2014
+
+- Edited 10r, 10v, part of 11r
+
+- Created Image to Text Artifact Citations for part 10r
+
+- Began editing preface to Gen 49
+
 ##July 8, 2014
 
 - Edited 121v, 122r, 122v
