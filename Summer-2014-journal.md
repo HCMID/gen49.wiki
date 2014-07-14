@@ -1,5 +1,19 @@
 ## Daily log, most recent entry on top ##
 
+##July 14, 2012
+
+- Edited 13r
+
+- Continued working on abstract
+
+##July 11, 2014
+
+- Edited 12v, and part of 13r
+
+- Worked on first draft of abstract
+
+##July 10, 2014
+
 ##July 9, 2014
 
 - Edited 10r, 10v, part of 11r
