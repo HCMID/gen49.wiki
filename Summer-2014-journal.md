@@ -1,5 +1,13 @@
 ## Daily log, most recent entry on top ##
 
+##July 16, 2014##
+
+- Edited 14v, therey completing the preface of the Geneva 49 manuscript
+
+- Reedited the text so that the "ann" abbreviations expand to "annis" rather than "annos", as indicated by "Annis" on 14v
+
+- Reedited the main text so that, generally, numbers separated by periods are edited: .<num>XII</num>.
+
 ##July 15, 2014
 
 - Edited 13v, 14r
