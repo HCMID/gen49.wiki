@@ -1,7 +1,7 @@
 ## Daily log, most recent entry on top ##
 ##July 17, 2014##
 
--Reedited the text again so that our original format for period placement was restored
+- Reedited the text again so that our original format for period placement was restored
 
 ##July 16, 2014##
 
