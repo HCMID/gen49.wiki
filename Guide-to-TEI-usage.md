@@ -32,7 +32,9 @@ Data rows fall in three categories:
 3. Normal data rows:  no `@role` attribute needed;  for `@n` attribute, use the format OLYMPIAD_YEAR, e.g., year 1 of the second Olympiad would have `@n` attribute `2_1`.
 
 4. If a row contains a mix of normal data, regnal information, or olympiads, the row is given an attribute in accordance with the highest priority data present, with Olympiads being highest priority and a data row being the lowest priority.
+
 ### Identifying cells
+
 1. If there is no text or number in a cell, identify each individual cell with the attribute `@role`=`spatium`.
 
 2. If a change in rule occurs in the same row as a change in Olympiad, identify the row using the procedure outlined for any normal Olympiad row. However, in the individual cell where the change in rule occurs, identify that cell individually with the attribute `@role` = `regnal`.
