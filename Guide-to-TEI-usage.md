@@ -41,7 +41,7 @@ Data rows fall in three categories:
 
 3. If there is a change in name of the group in the header in the middle of the page, denoted most often by a circular data entry identical to those in the header row, the individual cell is labeled as `@role` = `filium` with an appropriate `@n` attribute consistent with [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
 
-4. If there is only a number in the cell, it needs no additional identification.
+4. If there is only a number in the cell or plain text, it needs no additional identification.
 
 ### Identifying Text
 
