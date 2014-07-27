@@ -23,3 +23,5 @@ Josephus writes of killing in Judea (109v), Irenaeus discusses persecution of Ch
 - How was this manuscript composed? The existence of faint marks seems to suggest a second scribe or at the very least a second pass.
 
 - What do the alternate readings (introduced by al') tells us about the source material for the composition of the manuscript?
+      - Instances of al' in Gen49: 44_4, 55_r1, 65_1, 77_4, 83_1, 153_2, 154_4, 158_3, 162_1, 177_1, 178_1,   194_4, 204_1, 218_1_r1, 220_1, 227_2 (x2), 228_1, 228_2, 236_1, 244_2, 265_1, 271_2, 273_2, 273_3, 276_1, 281_2, 284_3 (x2), 285_1, 285_2, 285_4, 286_13
+
