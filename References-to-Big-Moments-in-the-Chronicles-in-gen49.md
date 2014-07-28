@@ -1,4 +1,4 @@
-For a comparable lis in the Vadianische Sammlung 298, go (here)(https://github.com/HCMID/vadslg298/wiki/References-to-Big-Moments-in-the-Chronicles-in-St.-Gallen-298)
+For a comparable lis in the Vadianische Sammlung 298, go [here](https://github.com/HCMID/vadslg298/wiki/References-to-Big-Moments-in-the-Chronicles-in-St.-Gallen-298)
 
 - Establishment of 1st Olympiad 68v-69r
 - Romulus becomes 1st king of Rome 71r
