@@ -6,7 +6,7 @@
 - Ascension of the Persians 82v
 - Fall of the Lydians 83v
 - Fall of the Egyptians 85r
-- The Ptolemies begin to rule in Egypt 92v
+- The Death of Alexander and the beginning of Ptolemaic rule in Egypt 92v
 - Syria and Asia unite 94r
 - Return of Judaean Kingdom 98v
 - End of Egypt under Cleopatra 104v
