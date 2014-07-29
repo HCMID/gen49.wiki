@@ -1,4 +1,13 @@
 ## Daily log, most recent entry on top ##
+
+##July 28, 2014##
+
+- Began to conduct preliminary comparative research on the Gen49 and Vadslg298. 
+ - Particularly, the big moments were analyzed in both manuscripts and compared
+ - All uses of aliter were documented and analyzed
+
+- aliter's re-edited to follow the TEI &lt;note> format
+ 
 ##July 17, 2014##
 
 - Reedited the text again so that our original format for period placement was restored
