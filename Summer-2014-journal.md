@@ -1,5 +1,9 @@
 ## Daily log, most recent entry on top ##
 
+##July 31, 2014##
+
+- Met to discuss Distant Reading
+
 ##July 29, 2014##
 
 - Created the poster for the summer research symposium
