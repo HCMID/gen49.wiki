@@ -1,5 +1,9 @@
 ## Daily log, most recent entry on top ##
 
+##August 1, 2014##
+
+- END OF SUMMER TERM
+
 ##July 31, 2014##
 
 - Met to discuss Distant Reading
