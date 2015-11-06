@@ -2,7 +2,7 @@ This wiki is for contributors to the HC MID editions of three MSS of Jerome's *C
 
 - Geneva Library, Ms. lat. 49
 - St. Gallen Kantonsbibliothek, Vadianische Sammlung 298
-- Bern, Burgerbibliothek 219
+- Bern, Burgerbibliothek 219. See images [here](http://beta.hpcc.uh.edu/hmt/e-codices-mirror/latin/Bern219/)
 
 
 ## Important information
