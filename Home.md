@@ -1,6 +1,5 @@
-This wiki is for contributors to the HC MID editions of three MSS of Jerome's *Chronicles*:
+This wiki is for contributors to the HC MID edition of Geneva Library, Ms. lat. 49, Jerome's *Chronicles*.
 
-- Geneva Library, Ms. lat. 49
 - St. Gallen Kantonsbibliothek, Vadianische Sammlung 298
 - Bern, Burgerbibliothek 219. See images [here](http://beta.hpcc.uh.edu/hmt/e-codices-mirror/latin/Bern219/)
 
