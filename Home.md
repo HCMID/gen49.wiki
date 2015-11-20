@@ -18,6 +18,9 @@ We need to complete the following indices (`.csv` files in the `indices` directo
 
 See [these instructions](unveil) for validating editorial work in the UnVEIL VM.
 
+## Developing an authority list for personal names
+
+See [this page](authlists)
 
 ## Important information
 
