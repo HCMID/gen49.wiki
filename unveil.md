@@ -18,5 +18,8 @@ In the VM, open a terminal, and run
 
     sh /vagrant/gen49/scripts/dse.sh URNTOVALIDATE
 
+Reports from UnVEIL will be in the folder `/vagrant/unveil/build`
+
+
 
     
