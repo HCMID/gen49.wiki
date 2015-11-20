@@ -23,12 +23,15 @@ When material from each of the working projects is validated, it should be integ
 
 ## Links to useful resources
 
+- Citable [bifolio images][g49bifolios] of Geneva 49
 - [Citable resources][1] (currently served from Houston)
 - Guide to [creating images of bifolio spreads with GIMP][2] (also useful for Mac users
 working Seashore)
 - List of [Major Events in the Chronicles][3]
 
 
+
+[g49bifolios]: http://beta.hpcc.uh.edu/tomcat/mss/browseimg?urn=urn:cite:hcmid:gen49bifolioimg
 
 [2]:http://shot.holycross.edu/hcmid/guides/gimp-bifolio.html
 
