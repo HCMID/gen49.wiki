@@ -15,6 +15,10 @@ We need to complete the following indices (`.csv` files in the `indices` directo
 - `textToPage.csv`: index of text passages to (single) page
 - `pageToDefaultImage.csv`: index of pages to bifolio images ([issue 58](https://github.com/HCMID/gen49/issues/58), assigned to Neel Smith to generate from a script)
 
+
+See [these instructions](unveil) for validating editorial work in the UnVEIL VM.
+
+
 ## Important information
 
 - guide to [TEI markup](https://github.com/HCMID/gen49/wiki/Guide-to-TEI-usage)
