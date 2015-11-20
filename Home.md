@@ -5,6 +5,15 @@ Work in this repository is coordinated with parallel work on MSS in St. Gallen (
 When material from each of the working projects is validated, it should be integrated in the central Jerome repository: <https://github.com/HCMID/jerome>
 
 
+
+## Validating and verifying work on Geneva 49
+
+We need to complete the following indices (`.csv` files in the `indices` directory):
+
+- index of pages to bifolio images ([issue 58](https://github.com/HCMID/gen49/issues/58), assigned to Neel Smith)
+- `textToImage.csv`: index of text passages to documentary image
+- `textToPage.csv`: index of text passages to (single) page
+
 ## Important information
 
 - guide to [TEI markup](https://github.com/HCMID/gen49/wiki/Guide-to-TEI-usage)
