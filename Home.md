@@ -1,7 +1,8 @@
 This wiki is for contributors to the HC MID edition of Geneva Library, Ms. lat. 49, Jerome's *Chronicles*.
 
-- St. Gallen Kantonsbibliothek, Vadianische Sammlung 298
-- Bern, Burgerbibliothek 219. See images [here](http://beta.hpcc.uh.edu/hmt/e-codices-mirror/latin/Bern219/)
+Work in this repository is coordinated with parallel work on MSS in St. Gallen ([Kantonsbibliothek, Vadianische Sammlung, Ms. 298](https://github.com/HCMID/vadslg298)) and Bern ([Burgerbibliothek, Cod. 219](https://github.com/HCMID/bern219)).
+
+When material from each of the working projects is validated, it should be integrated in the central Jerome repository: <https://github.com/HCMID/jerome>
 
 
 ## Important information
