@@ -10,9 +10,10 @@ When material from each of the working projects is validated, it should be integ
 
 We need to complete the following indices (`.csv` files in the `indices` directory):
 
-- index of pages to bifolio images ([issue 58](https://github.com/HCMID/gen49/issues/58), assigned to Neel Smith)
+
 - `textToImage.csv`: index of text passages to documentary image
 - `textToPage.csv`: index of text passages to (single) page
+- `pageToDefaultImage.csv`: index of pages to bifolio images ([issue 58](https://github.com/HCMID/gen49/issues/58), assigned to Neel Smith to generate from a script)
 
 ## Important information
 
